@@ -56,3 +56,4 @@ run_time,command,status,dates_added,revisions,warnings,errors
 2026-12-15T16:25:34+05:30,update,ok,2,,,
 2026-12-16T10:20:22+05:30,update,warning,0,,"2026-12-15: stored date not in fresh download, kept as stored",
 2026-12-16T12:12:37+05:30,update,warning,0,,"2026-12-15: stored date not in fresh download, kept as stored",
+2026-12-17T01:29:52+05:30,update,warning,0,,"2026-12-16: skipped, no Nifty 50 close; treated as no session",
